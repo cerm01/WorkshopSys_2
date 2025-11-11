@@ -1,0 +1,11 @@
+env/
+gui/__pycache__/
+gui/pruebas.py
+server/__pycache__/
+dialogs/__pycache__/
+taller.db
+generar_final.py
+ml/__pycache__/
+modelo_ml_onehot.pkl
+modelo_metadata.pkl
+__pycache__/
